@@ -1,0 +1,14 @@
+pandas
+matplotlib
+table-evaluator
+datasets
+scikit-learn
+be-great
+imbalanced-learn
+ctgan
+
+# torch==1.12.0+cu113 torchvision==0.13.0+cu113 torchaudio===0.12.0 --extra-index-url https://download.pytorch.org/whl/cu113
+
+
+
+# graphviz must be installed on the computer (ex: sudo apt install graphviz)

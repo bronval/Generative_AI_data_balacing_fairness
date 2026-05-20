@@ -1,0 +1,1001 @@
+Unnamed: 0,Age,Sex,Job,Housing,Saving accounts,Checking account,Credit amount,Duration,Purpose
+-109,19,female,3,rent,rich,moderate,2688,22,car
+1024,18,male,2,own,,,2388,27,radio/TV
+191,33,female,2,own,little,,2776,25,furniture/equipment
+848,19,male,1,own,little,,1449,17,car
+557,21,female,1,own,,,1170,22,car
+65,38,female,3,own,little,moderate,3182,24,domestic appliances
+763,57,male,2,rent,little,rich,9922,22,business
+770,23,male,2,rent,moderate,moderate,1539,67,business
+814,19,male,1,own,little,,4145,17,repairs
+677,23,male,1,own,little,,3221,14,furniture/equipment
+491,24,female,1,rent,little,,255,27,car
+601,64,male,1,own,little,,637,19,car
+1073,25,male,3,own,little,little,473,4,car
+802,27,male,3,free,little,little,2614,21,furniture/equipment
+954,27,male,2,own,little,little,13991,26,car
+394,24,male,3,own,little,,4200,26,furniture/equipment
+272,21,female,2,rent,,,1503,67,education
+1039,21,male,2,own,moderate,little,2900,27,car
+305,69,female,2,own,little,moderate,1207,26,radio/TV
+390,16,female,1,rent,,moderate,2724,55,radio/TV
+975,54,male,3,own,quite rich,,1884,50,furniture/equipment
+372,19,female,2,rent,rich,,1626,51,business
+656,25,male,2,free,,little,115,2,radio/TV
+476,33,male,1,free,little,little,2913,54,radio/TV
+498,27,female,2,own,little,,1163,18,radio/TV
+95,16,male,3,own,little,,2297,46,furniture/equipment
+648,16,male,1,own,little,rich,16163,21,education
+721,31,male,2,own,little,,2024,23,car
+988,28,male,2,own,,,4897,67,car
+169,21,female,2,own,,little,3221,21,repairs
+167,18,male,1,free,little,rich,8505,14,education
+884,38,male,2,free,little,,1551,21,furniture/equipment
+552,41,male,1,own,little,,2894,18,furniture/equipment
+1140,26,male,2,own,,,19123,41,domestic appliances
+878,30,female,3,free,moderate,,2055,27,radio/TV
+94,25,female,1,own,little,,1860,27,radio/TV
+1133,37,male,2,free,little,,17099,16,furniture/equipment
+483,32,female,3,own,rich,,4321,26,education
+769,27,male,2,own,little,,4843,25,car
+982,29,male,1,rent,moderate,,7186,12,radio/TV
+773,33,female,3,own,little,little,722,19,car
+390,19,male,2,free,,,761,58,furniture/equipment
+185,39,female,2,own,quite rich,,2782,25,furniture/equipment
+916,18,male,1,own,,,1257,42,car
+1041,33,male,2,own,little,little,3190,62,car
+395,23,male,2,own,quite rich,,8887,25,radio/TV
+176,45,male,3,own,little,,2300,30,car
+116,32,female,2,rent,little,little,2113,22,radio/TV
+1019,16,male,3,rent,little,little,2312,28,domestic appliances
+986,26,male,1,own,moderate,moderate,1282,7,vacation/others
+1167,32,male,3,own,little,moderate,2299,27,business
+965,17,female,3,own,little,moderate,8286,24,business
+614,25,male,2,own,little,,1370,31,car
+756,22,male,2,own,little,rich,2662,55,radio/TV
+1164,26,male,3,own,little,little,18319,27,car
+975,43,male,1,rent,quite rich,moderate,5176,13,education
+984,23,male,3,own,little,little,2982,9,repairs
+395,57,male,3,own,quite rich,,5618,71,car
+412,49,male,3,free,little,,2346,24,business
+55,42,male,3,own,little,rich,2866,26,car
+894,20,male,1,own,rich,rich,1313,24,education
+390,27,male,1,own,,,1911,15,radio/TV
+1035,37,male,3,own,little,little,541,42,radio/TV
+328,22,male,3,own,quite rich,,1895,26,car
+903,40,male,3,own,little,,11133,26,education
+240,31,male,3,free,,moderate,17498,22,radio/TV
+932,23,male,1,own,little,moderate,561,45,radio/TV
+535,27,female,3,rent,little,,1335,72,radio/TV
+590,27,male,3,rent,moderate,little,599,30,radio/TV
+989,20,male,2,own,moderate,moderate,714,18,furniture/equipment
+275,19,male,2,own,little,moderate,667,41,business
+441,24,female,2,rent,little,,3924,14,car
+281,27,female,2,own,,little,4012,22,furniture/equipment
+941,39,male,3,free,little,,403,26,education
+39,23,male,3,free,rich,little,1120,25,car
+869,21,male,2,rent,little,little,3169,11,car
+436,58,male,2,own,little,little,3617,26,car
+933,20,female,1,own,little,rich,2241,24,radio/TV
+-31,23,male,3,own,,,2784,4,radio/TV
+366,24,male,2,own,little,,3157,25,furniture/equipment
+474,30,male,3,free,,little,2081,27,car
+978,37,female,2,rent,little,,468,23,furniture/equipment
+800,26,male,1,rent,quite rich,rich,2878,54,education
+548,20,female,1,rent,moderate,,812,26,car
+348,37,female,2,own,little,,4573,11,car
+5,22,male,2,own,little,little,1343,21,business
+666,22,female,2,rent,little,,1648,43,radio/TV
+1181,22,female,2,own,,moderate,2532,26,car
+33,21,male,2,own,moderate,,2129,35,furniture/equipment
+898,36,male,3,own,,little,2172,23,car
+918,20,male,3,own,little,,4752,24,education
+679,29,female,2,own,,rich,2240,43,radio/TV
+335,25,male,3,own,quite rich,moderate,2662,26,repairs
+382,16,female,2,own,little,rich,4148,34,education
+804,30,female,1,own,little,,2527,49,car
+966,27,female,1,own,little,,2899,12,business
+913,32,male,3,own,,,665,32,car
+351,29,male,1,own,little,,1581,52,radio/TV
+823,22,male,2,own,little,little,11629,37,education
+861,18,male,2,free,little,little,1730,13,education
+943,49,female,3,own,little,,421,8,furniture/equipment
+301,25,female,2,own,little,moderate,-90,20,car
+896,28,male,2,rent,little,moderate,1128,65,repairs
+1088,21,male,3,own,quite rich,moderate,1760,18,car
+-115,22,male,1,free,little,little,4138,25,domestic appliances
+724,19,female,1,own,little,,1094,27,radio/TV
+944,30,female,2,own,little,,3696,43,car
+1108,32,female,3,own,,,1746,20,car
+486,34,female,3,rent,little,,1781,17,radio/TV
+268,63,male,2,free,little,little,17301,8,car
+672,31,male,0,own,moderate,rich,1714,27,car
+202,20,female,2,own,little,rich,2400,68,radio/TV
+791,23,male,1,own,little,,11296,26,furniture/equipment
+657,20,female,2,rent,little,moderate,1974,25,radio/TV
+1139,24,male,2,rent,moderate,,2015,45,car
+872,23,male,1,own,moderate,,2680,27,car
+865,22,male,3,rent,little,,1441,24,vacation/others
+913,29,male,3,own,little,little,592,23,education
+110,24,male,2,own,little,little,2247,9,radio/TV
+1104,19,male,3,own,little,moderate,1985,26,radio/TV
+409,33,female,1,rent,little,moderate,2026,69,radio/TV
+771,23,male,2,own,moderate,little,707,21,radio/TV
+1054,64,male,1,own,,,2225,27,business
+816,22,male,3,own,,moderate,2488,21,furniture/equipment
+-126,27,female,2,rent,moderate,moderate,2203,26,business
+66,25,male,2,own,little,,2235,61,radio/TV
+387,21,female,1,own,little,,2219,28,furniture/equipment
+819,30,male,3,rent,moderate,moderate,2677,41,business
+738,22,male,3,own,,,12045,25,education
+1052,23,male,3,own,moderate,little,7883,21,education
+1077,25,male,1,own,moderate,,2559,21,radio/TV
+914,21,male,2,own,little,little,3696,15,domestic appliances
+658,22,male,2,free,rich,,12765,19,domestic appliances
+1124,25,female,1,own,little,,1114,25,radio/TV
+1181,14,male,2,own,rich,,6320,11,car
+652,19,male,2,rent,,rich,3661,16,vacation/others
+-121,30,female,1,own,,moderate,540,12,domestic appliances
+586,25,male,2,own,moderate,,1635,24,car
+64,30,male,1,own,little,moderate,6197,15,education
+907,25,male,2,free,little,,3832,26,furniture/equipment
+1177,24,male,3,own,moderate,little,11160,26,car
+394,28,male,1,free,little,little,2531,27,radio/TV
+360,24,male,3,own,moderate,,7781,9,car
+118,21,male,1,rent,little,rich,9286,79,furniture/equipment
+819,36,male,2,own,moderate,moderate,2111,55,education
+338,30,female,3,free,little,,1948,19,business
+470,37,male,1,free,,little,1399,21,car
+448,23,male,2,rent,quite rich,,1853,42,furniture/equipment
+577,21,male,3,own,quite rich,,1498,26,car
+976,27,male,3,own,little,moderate,2121,76,radio/TV
+-75,24,male,2,free,moderate,,4189,21,domestic appliances
+860,22,male,2,own,little,,6909,21,furniture/equipment
+454,30,male,2,own,little,moderate,5600,60,car
+1011,38,male,2,own,little,,2867,26,furniture/equipment
+1183,30,male,3,own,little,little,-532,67,education
+461,22,female,3,own,little,moderate,2265,31,car
+269,25,female,2,own,little,,1671,66,furniture/equipment
+289,35,female,1,own,little,,6352,12,radio/TV
+909,17,female,2,rent,little,,2830,24,furniture/equipment
+658,38,male,3,own,moderate,rich,9662,12,car
+940,33,male,0,own,quite rich,moderate,9164,18,radio/TV
+278,46,female,2,own,little,,2288,70,business
+1122,16,male,2,own,little,,2857,27,domestic appliances
+284,55,male,2,own,moderate,moderate,9586,24,car
+190,23,male,3,free,moderate,little,1369,27,radio/TV
+1059,29,male,3,own,quite rich,little,2493,27,car
+1042,38,male,2,rent,little,,16123,27,repairs
+226,64,male,2,free,moderate,,6043,55,car
+1085,45,male,2,own,rich,,2848,25,radio/TV
+924,18,female,2,own,rich,little,2713,18,furniture/equipment
+575,19,male,3,own,moderate,,960,14,education
+624,22,male,3,own,,rich,-115,66,domestic appliances
+564,25,female,2,own,,little,755,28,furniture/equipment
+282,24,male,2,own,little,little,1871,21,furniture/equipment
+345,29,male,2,rent,little,rich,1748,28,radio/TV
+468,62,female,3,own,quite rich,little,5337,23,car
+895,25,female,2,free,,moderate,5280,19,furniture/equipment
+404,30,female,3,own,little,,2111,25,furniture/equipment
+764,33,female,1,own,quite rich,moderate,1541,75,car
+791,43,male,3,free,,,2178,13,car
+1137,17,male,2,own,rich,little,2894,26,car
+565,33,female,3,own,moderate,,1952,21,car
+750,25,female,3,free,moderate,,2492,8,education
+485,25,male,3,free,little,,5526,8,radio/TV
+233,23,male,2,own,,moderate,3337,71,furniture/equipment
+217,31,female,2,rent,moderate,,379,24,car
+1011,40,male,2,free,,,3174,26,business
+814,17,male,3,rent,,moderate,1975,24,business
+876,16,male,1,free,little,rich,2671,10,car
+679,35,female,2,own,little,little,2553,27,radio/TV
+1032,24,male,3,free,little,little,2759,19,car
+1037,19,male,2,free,,,2316,24,radio/TV
+43,37,male,2,rent,little,moderate,2027,12,radio/TV
+698,21,female,3,rent,little,,1438,11,radio/TV
+363,19,male,3,own,little,,1242,24,vacation/others
+1063,21,male,2,own,,moderate,3122,40,domestic appliances
+270,31,male,2,own,moderate,little,2883,24,vacation/others
+328,41,male,2,own,little,,1999,25,furniture/equipment
+876,42,male,1,free,little,moderate,1024,22,radio/TV
+864,18,male,3,own,little,little,2062,25,education
+578,24,male,3,own,moderate,moderate,2193,13,car
+672,33,male,3,rent,,,3617,26,repairs
+460,19,female,2,own,little,,1372,24,car
+804,20,male,1,own,little,,637,23,business
+504,30,male,1,rent,rich,,1144,27,radio/TV
+247,31,female,2,free,little,moderate,5249,27,car
+631,20,male,3,rent,little,moderate,1468,40,furniture/equipment
+755,27,male,2,own,moderate,little,9432,27,education
+134,27,female,3,own,little,moderate,6949,23,furniture/equipment
+529,42,male,1,own,little,little,1508,21,radio/TV
+579,31,female,3,own,quite rich,moderate,2476,12,furniture/equipment
+704,24,male,2,rent,quite rich,,2142,23,radio/TV
+103,32,male,1,own,moderate,,2880,26,business
+748,17,male,3,own,quite rich,moderate,3226,16,radio/TV
+1060,31,male,2,rent,quite rich,moderate,1630,24,domestic appliances
+180,63,male,1,own,little,little,3116,42,car
+413,30,male,2,own,little,little,1688,23,car
+440,31,male,2,own,quite rich,,3747,6,business
+313,23,male,2,rent,moderate,,4571,17,furniture/equipment
+1044,24,male,2,own,rich,,9021,71,car
+1142,38,male,1,free,,,5358,14,business
+1111,16,male,2,rent,little,little,2929,25,radio/TV
+958,38,female,2,own,little,little,1187,19,radio/TV
+598,21,male,2,own,little,,17761,23,car
+1049,53,female,3,own,moderate,moderate,6293,13,furniture/equipment
+628,63,male,3,rent,little,,674,14,business
+914,36,male,3,rent,,,524,20,car
+647,32,male,3,rent,,,4717,24,car
+888,16,male,1,rent,little,,3928,18,car
+335,24,male,2,own,little,,6037,26,car
+345,26,female,2,rent,,moderate,2696,70,business
+751,23,male,1,own,little,moderate,2418,21,repairs
+487,35,female,3,own,little,little,698,27,car
+986,28,male,2,rent,little,little,682,52,car
+356,24,male,3,own,little,,6390,22,car
+557,36,male,2,free,little,little,3240,42,car
+618,28,male,2,own,little,,2644,38,radio/TV
+297,23,male,1,own,little,,4346,15,radio/TV
+917,25,male,3,free,moderate,little,5998,17,car
+802,29,female,1,own,little,rich,2135,27,car
+1006,20,male,2,free,,,234,28,furniture/equipment
+749,28,male,3,own,little,moderate,1325,19,radio/TV
+742,26,male,2,own,little,little,1339,25,car
+299,30,male,3,rent,,moderate,3234,72,car
+820,41,male,2,rent,little,little,441,15,furniture/equipment
+480,50,female,1,own,,,2206,18,car
+264,34,female,2,own,little,moderate,1374,30,car
+304,30,male,3,own,little,little,4190,17,radio/TV
+966,22,female,3,free,little,,1507,28,repairs
+1040,23,female,1,own,moderate,moderate,2985,28,education
+455,37,male,2,own,little,,10467,64,furniture/equipment
+630,32,male,3,rent,little,little,9643,13,education
+835,18,male,3,own,moderate,,2917,64,radio/TV
+280,21,male,1,free,,moderate,-183,23,business
+676,14,male,3,own,moderate,little,2680,66,radio/TV
+380,23,female,3,rent,moderate,moderate,697,27,car
+636,30,female,2,own,quite rich,,11552,51,furniture/equipment
+590,23,male,2,rent,little,moderate,2818,27,repairs
+706,37,female,2,rent,quite rich,little,1189,26,repairs
+339,18,female,3,own,little,little,12878,27,car
+640,15,female,2,own,quite rich,moderate,2272,25,car
+736,41,female,3,rent,rich,,845,27,repairs
+1121,29,female,1,own,moderate,,8603,27,business
+981,23,male,3,own,quite rich,moderate,781,60,furniture/equipment
+932,19,male,3,free,,little,5372,22,car
+404,25,male,2,own,rich,,428,25,car
+700,21,male,3,own,little,,13232,40,car
+266,45,male,2,free,little,rich,819,28,radio/TV
+632,26,female,2,own,moderate,,5582,25,domestic appliances
+601,28,female,2,own,little,moderate,1331,16,education
+355,22,male,2,free,little,,1554,19,radio/TV
+675,21,male,1,own,moderate,moderate,19117,27,car
+242,16,male,3,own,little,,1132,15,car
+968,31,male,2,own,little,,1912,5,business
+368,35,male,3,own,little,,3177,23,furniture/equipment
+218,24,male,3,own,little,,3122,26,furniture/equipment
+306,20,female,2,rent,,moderate,864,27,furniture/equipment
+825,29,female,2,own,little,,9385,17,furniture/equipment
+622,24,male,1,own,little,,22333,25,car
+987,31,male,3,own,,,1337,26,radio/TV
+599,32,male,2,own,little,little,774,23,furniture/equipment
+676,26,female,2,rent,,,1765,37,car
+453,36,male,3,own,,moderate,1321,20,domestic appliances
+118,42,female,3,own,rich,,3278,26,furniture/equipment
+1149,31,female,2,own,little,,2204,38,car
+789,23,male,2,own,quite rich,little,3025,39,car
+248,25,male,3,own,,,10939,25,repairs
+795,15,male,1,own,,little,1725,41,radio/TV
+857,42,female,3,rent,little,,1501,22,education
+661,17,female,2,own,little,,1210,30,education
+65,53,male,3,own,,,2030,48,radio/TV
+40,26,male,1,own,quite rich,little,712,74,business
+539,34,male,2,own,quite rich,rich,1306,50,education
+439,21,male,1,own,moderate,,-203,18,car
+228,27,male,2,own,little,,3471,25,car
+331,20,male,2,own,little,moderate,8698,23,car
+1039,21,male,3,own,,,2310,13,car
+343,18,male,1,own,quite rich,moderate,1584,45,car
+910,30,male,1,own,,moderate,-231,25,car
+631,24,female,2,own,rich,little,6947,19,car
+257,29,male,1,own,moderate,little,5185,9,radio/TV
+736,25,female,2,own,,moderate,10342,22,car
+-7,31,male,2,own,moderate,little,1627,24,radio/TV
+747,20,male,2,free,,little,21834,19,car
+705,28,female,2,rent,little,little,2757,27,furniture/equipment
+1195,29,male,1,own,little,,2575,24,radio/TV
+940,31,male,3,own,little,rich,2104,19,radio/TV
+644,44,male,3,own,little,,10271,25,furniture/equipment
+951,42,male,2,own,little,rich,175,74,car
+399,20,male,2,own,little,,1606,24,car
+468,19,male,1,rent,moderate,moderate,1504,21,radio/TV
+989,24,male,3,own,quite rich,little,4040,15,business
+333,24,male,3,free,quite rich,little,296,71,car
+513,33,male,1,own,little,,2292,37,repairs
+330,66,female,3,own,moderate,little,2274,26,repairs
+1028,33,male,2,own,,moderate,1289,25,car
+447,29,male,3,own,moderate,little,1710,26,radio/TV
+817,28,male,2,free,little,,5163,19,business
+253,27,female,3,own,quite rich,moderate,18599,17,car
+423,23,male,2,free,moderate,moderate,1695,9,radio/TV
+931,29,female,3,free,,little,16201,24,radio/TV
+955,21,male,3,own,quite rich,little,685,35,domestic appliances
+-129,26,male,2,own,little,moderate,10795,19,radio/TV
+718,21,male,1,free,quite rich,little,5124,20,radio/TV
+678,25,male,2,own,,,964,26,car
+907,31,male,2,free,little,moderate,10430,25,radio/TV
+193,47,male,1,own,little,moderate,2657,27,car
+1142,56,male,3,own,quite rich,,1605,18,repairs
+85,79,male,3,own,quite rich,little,1020,14,furniture/equipment
+1073,32,female,3,free,little,,5736,26,business
+839,16,female,2,own,little,,12700,9,furniture/equipment
+1092,45,female,1,own,little,,5559,19,vacation/others
+59,20,female,3,own,moderate,,1615,17,radio/TV
+362,22,female,2,own,,,8972,10,car
+177,25,female,3,rent,,moderate,417,32,car
+311,16,female,2,own,quite rich,little,1681,25,radio/TV
+899,25,male,3,own,little,,2707,22,furniture/equipment
+481,19,female,2,own,rich,,1472,14,business
+337,31,male,3,own,little,,2334,23,radio/TV
+321,31,female,3,own,little,,17720,75,radio/TV
+741,21,male,2,own,little,,2800,23,radio/TV
+922,27,male,0,own,little,,22301,69,radio/TV
+292,39,female,3,rent,little,little,446,24,car
+412,30,male,2,own,,,14905,23,furniture/equipment
+1147,36,male,3,rent,moderate,moderate,874,6,car
+525,62,male,1,own,little,little,912,17,car
+404,27,male,3,own,little,moderate,2766,21,furniture/equipment
+856,36,male,2,own,little,moderate,2303,17,car
+565,45,male,3,rent,,little,3380,81,radio/TV
+596,78,male,2,own,little,rich,17355,19,education
+708,17,female,3,own,little,,22336,24,furniture/equipment
+81,15,male,3,rent,,,1722,13,furniture/equipment
+1054,26,male,2,own,rich,,3032,29,repairs
+723,67,male,2,own,moderate,moderate,-509,18,car
+1107,27,male,2,own,,,7317,26,furniture/equipment
+-7,22,male,2,own,little,moderate,1800,13,radio/TV
+921,57,male,2,own,,little,1458,27,radio/TV
+217,33,male,3,own,moderate,,19,27,radio/TV
+890,28,male,2,free,little,,10092,75,radio/TV
+290,31,female,3,own,moderate,little,3798,25,education
+1030,29,male,2,own,little,,3054,25,car
+587,68,female,1,own,little,,8726,66,furniture/equipment
+743,29,female,2,free,little,little,2406,20,radio/TV
+498,33,male,2,own,little,moderate,2585,19,business
+2,40,female,2,own,quite rich,,2428,67,car
+394,38,female,1,own,,rich,2863,60,furniture/equipment
+953,59,male,1,free,,,2028,16,radio/TV
+30,21,female,2,rent,little,rich,1320,25,radio/TV
+904,22,male,2,free,little,,12743,7,repairs
+282,22,female,2,own,,rich,3551,26,furniture/equipment
+926,35,male,3,rent,rich,moderate,606,16,vacation/others
+845,30,male,1,own,little,little,2706,26,furniture/equipment
+425,24,male,3,own,little,,2714,75,business
+674,22,female,0,rent,rich,,9783,24,radio/TV
+939,28,male,2,own,moderate,rich,2274,35,car
+503,26,female,3,rent,quite rich,,1582,23,radio/TV
+520,37,male,2,own,little,,1550,42,domestic appliances
+603,26,male,3,own,rich,moderate,1959,63,car
+354,21,male,2,own,,little,2114,47,education
+709,24,female,2,rent,rich,,1427,26,vacation/others
+754,36,male,1,free,little,,6078,24,radio/TV
+437,52,female,3,own,,,2933,9,radio/TV
+592,19,female,2,own,,moderate,636,19,furniture/equipment
+471,23,male,3,own,little,,1542,41,car
+1061,73,male,1,free,little,,1387,25,car
+832,44,female,3,own,moderate,,9103,26,radio/TV
+337,19,male,3,own,little,little,1843,33,car
+382,16,female,2,own,little,moderate,7062,41,radio/TV
+918,32,male,3,free,little,,217,48,car
+757,31,female,3,rent,little,,1206,23,radio/TV
+998,33,female,3,rent,little,,1554,38,car
+328,32,male,1,rent,,little,2458,19,radio/TV
+937,25,female,2,own,little,,3337,18,education
+648,46,female,3,rent,little,,3347,24,furniture/equipment
+869,32,male,2,own,moderate,moderate,68,42,radio/TV
+260,33,female,2,own,little,little,1454,28,car
+770,15,male,2,own,,moderate,2338,27,car
+950,15,male,2,own,little,little,1340,18,car
+950,30,male,3,rent,,,7679,6,car
+365,82,female,2,own,,,1063,27,car
+1063,59,male,1,free,little,,520,9,radio/TV
+570,24,male,2,rent,little,moderate,19206,26,car
+1151,23,male,2,own,little,moderate,9990,26,furniture/equipment
+442,69,female,3,own,,moderate,3229,24,education
+230,20,male,2,rent,moderate,,2083,8,radio/TV
+878,24,male,3,own,little,,2520,24,business
+239,34,male,0,own,moderate,moderate,262,14,business
+884,35,male,1,own,moderate,little,559,26,domestic appliances
+732,36,female,2,own,little,,2457,27,radio/TV
+705,35,male,3,own,little,moderate,2664,19,education
+425,40,male,1,own,,rich,4312,73,radio/TV
+1040,51,male,2,rent,little,moderate,2413,26,car
+896,16,female,2,own,little,little,9159,54,radio/TV
+518,19,male,1,rent,rich,,2447,25,radio/TV
+349,32,male,3,own,little,,1219,27,furniture/equipment
+840,22,male,2,own,moderate,rich,4296,27,education
+324,44,male,2,rent,,rich,2386,23,education
+1051,23,male,2,own,little,,4238,27,radio/TV
+882,24,female,1,free,little,little,1876,13,furniture/equipment
+999,30,male,1,own,little,,2779,45,furniture/equipment
+1146,34,male,2,own,quite rich,,1571,67,repairs
+1145,21,male,3,own,,moderate,745,25,education
+826,21,male,2,free,quite rich,moderate,5933,3,domestic appliances
+258,31,male,3,free,little,moderate,1537,24,radio/TV
+936,30,female,3,own,moderate,little,8033,52,car
+606,56,male,2,rent,quite rich,rich,1011,41,radio/TV
+640,16,male,3,own,little,,598,64,education
+187,22,male,2,own,,little,776,16,car
+527,53,male,2,own,,,11172,18,business
+832,23,male,2,free,,,1714,26,business
+381,39,female,1,own,moderate,,6191,21,business
+803,25,male,2,free,little,little,1645,25,car
+781,55,male,2,own,moderate,moderate,279,13,radio/TV
+235,15,male,2,own,moderate,,4261,26,furniture/equipment
+868,16,male,3,own,quite rich,moderate,2525,13,business
+388,30,female,2,own,moderate,little,12268,22,radio/TV
+-55,20,male,3,own,little,,2427,42,furniture/equipment
+773,37,female,2,own,little,moderate,5,34,repairs
+456,18,male,2,rent,little,,869,14,car
+1124,22,male,2,own,little,moderate,1383,23,car
+694,22,female,2,own,,little,2974,20,business
+632,28,male,3,own,,rich,2624,15,car
+317,22,male,2,rent,rich,rich,1256,40,repairs
+772,38,female,3,rent,little,little,15223,76,radio/TV
+876,47,female,2,own,moderate,,10698,27,radio/TV
+1014,27,female,2,own,little,,31,27,radio/TV
+896,35,male,2,own,,little,3081,20,radio/TV
+648,26,male,2,own,little,rich,14990,23,furniture/equipment
+209,57,male,2,own,,,3057,80,radio/TV
+95,37,male,3,own,moderate,moderate,2950,21,vacation/others
+1126,23,female,2,rent,little,rich,19625,73,radio/TV
+490,22,female,2,own,moderate,moderate,1064,27,business
+1033,24,male,2,own,quite rich,,4584,34,car
+286,32,female,2,own,,,3286,26,furniture/equipment
+396,29,male,3,own,little,little,12158,24,car
+429,32,male,2,own,little,,12550,28,car
+346,18,male,3,rent,little,little,4784,38,car
+48,22,male,2,free,moderate,moderate,370,25,furniture/equipment
+803,23,male,2,own,little,moderate,1880,22,education
+919,29,male,2,rent,little,moderate,2357,25,car
+940,25,female,3,rent,,,18514,8,furniture/equipment
+669,19,male,3,own,little,,1910,13,furniture/equipment
+128,28,female,2,own,little,,1706,21,radio/TV
+907,25,female,3,own,,,2112,25,furniture/equipment
+733,25,female,3,own,moderate,moderate,3502,47,education
+608,22,male,1,own,,moderate,2963,23,radio/TV
+424,24,male,1,own,little,,3214,27,car
+279,36,male,2,rent,little,,5136,35,business
+657,29,female,1,own,quite rich,,15269,22,furniture/equipment
+188,41,female,1,rent,little,little,1274,15,car
+855,17,male,2,rent,little,moderate,15379,10,radio/TV
+279,56,male,2,own,little,little,1180,21,car
+440,38,female,2,rent,rich,,2838,46,car
+978,34,male,3,own,little,,655,22,car
+342,28,male,2,own,,little,2807,22,car
+423,19,female,2,free,rich,,3074,47,radio/TV
+991,16,male,3,own,,moderate,3005,32,car
+931,27,female,1,free,,,5654,20,vacation/others
+1068,28,female,0,rent,moderate,moderate,1257,27,car
+1189,27,female,1,own,moderate,,1783,13,education
+556,15,male,2,own,,moderate,2139,27,car
+699,28,male,2,own,moderate,,2900,19,furniture/equipment
+457,16,female,2,own,,moderate,1967,18,car
+665,30,male,1,own,,,2701,26,furniture/equipment
+427,17,male,2,rent,rich,little,1971,26,repairs
+680,24,female,2,own,,,2413,24,car
+670,23,female,1,own,little,little,8620,27,furniture/equipment
+415,23,male,1,own,little,,10569,26,car
+248,20,male,2,own,moderate,little,566,25,car
+115,41,male,2,rent,little,,2139,24,car
+252,23,male,3,own,little,little,1402,26,furniture/equipment
+748,22,male,2,own,little,,2608,20,furniture/equipment
+1051,20,male,3,own,little,,823,3,car
+856,22,female,2,own,moderate,rich,737,44,business
+469,16,female,3,own,little,,2154,38,vacation/others
+1092,36,male,1,own,moderate,,2075,26,car
+124,27,male,3,own,,moderate,2719,11,business
+874,30,male,2,own,rich,rich,3724,28,car
+249,43,male,2,own,moderate,moderate,976,46,business
+339,42,male,2,own,little,moderate,2402,26,repairs
+998,24,male,3,own,little,rich,1843,11,radio/TV
+412,30,female,3,free,,moderate,2191,26,radio/TV
+982,42,male,1,own,little,moderate,397,26,car
+404,31,male,2,rent,,rich,16810,17,domestic appliances
+987,27,female,2,own,rich,,1277,57,furniture/equipment
+710,28,male,2,own,little,,2133,76,car
+104,35,female,2,rent,little,,3647,42,car
+248,22,male,2,own,little,,2810,21,car
+758,23,female,2,own,moderate,moderate,189,27,car
+543,26,male,2,rent,moderate,,10346,39,car
+673,20,male,1,rent,little,,8218,20,car
+965,28,male,3,own,quite rich,,2879,46,car
+281,35,male,3,own,,little,19305,11,radio/TV
+465,25,male,3,own,quite rich,little,1722,16,domestic appliances
+580,31,female,3,own,little,little,1767,26,radio/TV
+1037,19,female,2,rent,little,little,1034,20,car
+975,45,male,1,own,little,little,9019,17,car
+241,44,male,2,own,,,630,22,radio/TV
+741,22,male,2,own,moderate,little,2046,26,car
+1137,22,male,1,free,moderate,,2922,12,car
+922,33,female,3,rent,rich,moderate,2360,16,education
+323,22,male,1,own,moderate,moderate,998,18,furniture/equipment
+923,18,female,3,rent,little,,2742,65,car
+676,17,male,3,own,little,moderate,21057,27,radio/TV
+338,21,male,1,own,little,,2633,41,furniture/equipment
+227,32,male,2,own,moderate,,2178,22,radio/TV
+1095,31,female,3,own,,,803,56,radio/TV
+324,25,female,3,free,,rich,13339,25,car
+1064,37,female,3,own,rich,,360,70,radio/TV
+395,34,male,1,free,quite rich,,1261,73,car
+455,23,male,3,free,,,1709,24,furniture/equipment
+632,25,female,2,own,little,moderate,2091,26,car
+455,21,male,3,own,little,,4865,60,car
+315,25,female,2,free,quite rich,little,1348,19,repairs
+925,19,male,2,own,quite rich,moderate,4991,15,furniture/equipment
+405,30,female,3,own,little,rich,7588,25,radio/TV
+40,26,male,1,own,,moderate,1960,62,business
+973,20,female,2,rent,little,rich,3598,60,car
+1139,23,male,2,own,little,,19313,21,radio/TV
+743,26,female,2,rent,little,moderate,5911,26,repairs
+1099,38,female,2,own,little,,2910,27,radio/TV
+454,25,female,2,free,,moderate,17589,26,education
+403,26,male,1,rent,little,rich,1814,39,furniture/equipment
+663,46,male,2,rent,moderate,,2386,45,education
+359,33,female,2,free,little,moderate,4862,48,car
+848,44,female,2,own,little,,4838,17,car
+275,23,male,2,free,quite rich,rich,1226,25,radio/TV
+821,56,male,2,free,little,,1516,72,car
+124,21,female,3,own,little,,1299,23,car
+232,37,male,2,own,,little,1559,28,car
+943,37,male,1,own,little,little,2512,26,business
+1150,20,male,1,free,rich,,13608,19,car
+648,21,male,2,rent,quite rich,moderate,2414,26,domestic appliances
+246,23,male,1,free,little,little,9704,19,furniture/equipment
+776,35,female,3,own,moderate,rich,2813,75,car
+229,44,male,1,own,,,642,19,furniture/equipment
+721,39,male,2,rent,rich,moderate,12023,43,repairs
+246,33,female,1,own,little,moderate,842,22,education
+930,20,male,2,own,little,,6787,40,radio/TV
+369,25,male,3,own,little,little,2298,75,education
+1011,64,male,1,free,little,,7620,23,car
+931,32,female,3,own,little,,5128,68,radio/TV
+287,24,female,2,own,little,,3865,16,radio/TV
+268,22,male,1,own,little,little,706,19,radio/TV
+846,18,female,3,own,little,rich,5265,26,car
+883,23,female,2,free,moderate,,1176,16,domestic appliances
+294,30,female,2,own,little,,2199,16,domestic appliances
+1117,25,male,2,rent,little,moderate,2665,13,radio/TV
+1052,19,male,3,own,,little,1728,34,domestic appliances
+1085,29,female,3,own,moderate,moderate,2885,64,radio/TV
+417,21,male,3,own,little,,1527,67,car
+995,32,male,3,own,quite rich,,1281,23,car
+318,25,male,2,rent,,,2,27,radio/TV
+1010,36,male,3,own,moderate,moderate,2429,11,car
+319,20,male,1,own,little,little,19870,13,business
+935,37,female,1,free,little,,1216,27,furniture/equipment
+943,25,male,3,rent,quite rich,,1548,28,car
+885,26,male,2,own,moderate,moderate,-128,25,car
+837,18,male,2,own,little,,2203,21,car
+679,22,male,3,own,little,little,2693,16,car
+724,32,male,2,rent,little,,2088,22,business
+278,30,female,2,own,,rich,7089,14,business
+689,37,male,3,free,,little,4247,11,education
+504,20,male,2,own,little,moderate,5453,64,radio/TV
+1126,57,male,3,own,quite rich,,759,25,furniture/equipment
+882,27,male,1,own,,moderate,1619,18,furniture/equipment
+1008,63,female,2,own,little,little,583,25,car
+891,27,male,3,rent,quite rich,moderate,1830,28,car
+61,36,male,3,own,little,,8267,21,furniture/equipment
+1029,26,male,1,own,little,,897,22,furniture/equipment
+772,34,male,2,free,little,,4773,16,car
+1029,19,male,3,free,little,moderate,1681,27,education
+551,19,male,2,rent,quite rich,moderate,597,17,radio/TV
+387,26,male,2,own,,,3005,28,car
+1098,32,male,2,own,little,,1546,26,vacation/others
+312,30,male,2,own,rich,moderate,1621,23,furniture/equipment
+1172,24,female,2,own,quite rich,little,8326,13,business
+859,15,male,3,free,quite rich,little,19379,45,education
+1171,25,male,1,rent,quite rich,,18283,23,vacation/others
+937,42,male,2,own,little,,2481,18,car
+718,15,male,2,own,little,rich,8828,67,furniture/equipment
+689,18,male,3,own,little,moderate,2671,22,furniture/equipment
+437,26,male,2,own,little,rich,1916,26,furniture/equipment
+420,38,male,3,own,little,little,2203,22,car
+829,18,male,2,own,quite rich,,3262,16,furniture/equipment
+396,34,female,2,own,little,little,6316,17,radio/TV
+804,32,female,1,rent,,moderate,5350,44,business
+733,25,female,3,free,little,,941,34,radio/TV
+928,31,male,3,own,moderate,,755,22,business
+-4,26,male,2,own,,,2575,25,car
+848,36,male,2,own,little,moderate,1964,27,radio/TV
+926,26,male,3,own,,rich,9168,39,furniture/equipment
+794,23,male,2,free,little,little,2815,24,furniture/equipment
+659,33,male,3,own,little,,-42,26,radio/TV
+858,23,female,2,own,,moderate,8852,47,radio/TV
+863,31,male,2,free,,,1784,25,business
+505,21,male,2,own,little,,365,20,radio/TV
+1007,29,female,1,own,little,,2753,24,radio/TV
+1106,23,male,2,free,little,moderate,7540,24,business
+11,35,male,2,own,little,moderate,3307,19,business
+735,24,male,2,free,little,,644,26,radio/TV
+192,19,male,1,own,little,moderate,9012,22,car
+400,49,male,1,own,little,moderate,2871,27,furniture/equipment
+881,22,male,3,own,rich,moderate,2005,26,furniture/equipment
+756,24,male,2,own,,little,405,22,car
+408,29,male,1,free,quite rich,,2748,21,car
+916,32,male,2,own,little,rich,12283,18,radio/TV
+850,32,female,2,own,moderate,,3086,14,radio/TV
+85,23,male,3,own,,,2962,26,car
+1092,19,female,1,own,little,,1632,75,education
+746,19,male,-1,own,little,,3169,27,repairs
+882,30,male,1,own,,little,1910,27,vacation/others
+327,30,female,2,rent,,,1289,25,domestic appliances
+508,25,male,2,rent,rich,,855,18,car
+257,15,male,3,own,rich,little,2807,11,car
+155,50,male,2,own,,moderate,11838,28,car
+985,17,male,2,own,little,moderate,11355,11,education
+196,24,male,2,rent,little,rich,18207,26,radio/TV
+725,23,male,3,own,little,rich,2632,25,car
+1157,24,female,3,own,little,,1975,22,radio/TV
+288,24,female,2,own,little,little,285,20,vacation/others
+817,31,male,2,free,moderate,rich,3014,59,radio/TV
+285,33,male,2,own,quite rich,,4843,27,radio/TV
+661,50,male,1,own,little,little,2005,21,furniture/equipment
+205,31,female,2,rent,little,moderate,997,18,car
+757,31,male,1,rent,little,moderate,3006,11,business
+100,28,female,1,own,,little,8071,27,car
+243,26,male,2,own,little,little,1274,22,domestic appliances
+1073,47,male,2,own,moderate,,17794,16,car
+991,31,male,1,rent,little,,2811,24,education
+517,17,male,3,own,little,,2376,16,repairs
+369,29,male,3,own,little,,625,37,furniture/equipment
+227,35,female,1,own,little,little,7924,73,car
+1081,46,male,1,own,little,little,5790,24,business
+954,34,male,1,rent,little,little,1288,68,car
+322,42,female,1,own,little,,455,75,car
+596,31,male,2,own,quite rich,,1206,22,radio/TV
+631,33,male,1,own,little,,19286,26,radio/TV
+759,27,male,2,rent,little,,946,22,furniture/equipment
+842,22,male,1,free,,,2587,18,furniture/equipment
+490,46,male,2,rent,little,moderate,2206,26,car
+334,26,male,2,own,little,moderate,1473,27,business
+759,27,male,2,rent,rich,,228,23,education
+353,19,female,2,own,little,,1201,69,furniture/equipment
+684,20,female,3,free,little,,3068,23,radio/TV
+218,23,male,3,free,quite rich,moderate,1677,25,radio/TV
+736,17,male,1,own,quite rich,moderate,32,29,car
+1015,27,female,3,own,little,little,3406,27,car
+958,19,male,3,free,little,little,3114,7,furniture/equipment
+854,29,male,1,own,little,rich,558,20,radio/TV
+857,21,male,3,rent,quite rich,moderate,3835,27,car
+266,26,female,2,own,moderate,moderate,10708,18,business
+964,24,female,3,own,little,,1499,69,radio/TV
+298,46,female,1,own,moderate,,4539,31,furniture/equipment
+791,28,male,3,own,rich,little,2362,64,car
+499,18,male,3,own,little,,1921,27,business
+774,27,male,2,own,moderate,moderate,2476,18,car
+226,21,female,3,own,,,16027,16,education
+442,31,female,2,rent,little,,708,39,furniture/equipment
+159,17,female,2,own,rich,rich,2228,22,education
+416,37,female,2,own,quite rich,moderate,2149,20,car
+443,22,female,2,rent,moderate,little,2736,25,education
+993,39,male,1,rent,,little,3089,13,car
+220,24,male,2,own,,,2097,24,radio/TV
+643,14,male,3,own,little,little,8798,27,domestic appliances
+1039,34,male,3,rent,quite rich,little,10038,25,radio/TV
+769,32,male,3,own,,,2999,26,furniture/equipment
+0,29,female,2,own,,rich,4188,25,furniture/equipment
+1082,26,male,2,own,moderate,little,1240,27,business
+732,45,male,3,own,,,40,19,car
+441,18,female,2,own,little,,1876,21,furniture/equipment
+844,36,male,2,free,moderate,,12109,73,car
+693,25,female,3,free,little,rich,17230,42,car
+893,37,male,3,rent,,moderate,2338,19,car
+835,34,male,1,free,moderate,,6284,27,radio/TV
+363,33,male,2,own,little,little,1586,26,car
+97,20,male,3,rent,little,little,-108,62,car
+421,34,male,2,own,little,rich,4618,24,car
+1026,16,male,2,own,little,,2823,24,furniture/equipment
+1168,17,female,2,free,moderate,,1039,20,education
+689,29,male,3,own,,,3047,20,furniture/equipment
+843,34,male,3,free,little,moderate,1555,15,furniture/equipment
+825,22,male,2,own,little,little,3008,10,radio/TV
+430,27,female,3,own,little,,418,22,furniture/equipment
+846,16,male,2,own,little,moderate,1492,26,car
+441,35,male,1,free,little,,1968,39,domestic appliances
+304,37,female,1,own,moderate,,2977,33,business
+265,20,male,2,own,little,moderate,753,17,business
+356,43,male,2,own,moderate,moderate,1342,16,car
+195,26,male,3,free,little,,1515,23,car
+853,27,female,3,own,little,,5019,64,furniture/equipment
+408,23,male,2,own,little,moderate,3164,21,business
+915,21,male,3,own,little,,3696,24,car
+641,31,male,2,rent,,moderate,1421,16,radio/TV
+991,24,male,2,free,quite rich,,1093,46,business
+831,27,male,1,own,moderate,,1824,17,radio/TV
+360,33,female,3,free,,moderate,2872,17,car
+317,31,female,1,own,,,1597,28,radio/TV
+253,25,male,2,own,,,2324,13,car
+955,22,male,2,own,moderate,,429,36,car
+638,19,male,1,rent,,little,11591,22,car
+1013,26,male,2,rent,little,,1519,25,radio/TV
+84,28,male,3,own,,,2077,11,repairs
+754,23,male,3,free,little,moderate,2159,22,car
+833,23,male,2,own,little,moderate,1960,57,radio/TV
+403,17,male,3,rent,moderate,,8719,74,radio/TV
+463,18,male,1,rent,,rich,-204,19,radio/TV
+289,24,female,2,rent,moderate,little,3708,15,car
+308,42,male,3,own,little,,1820,27,education
+943,28,male,2,free,rich,rich,1618,63,radio/TV
+527,29,male,1,rent,little,little,250,23,furniture/equipment
+974,26,male,2,free,little,moderate,1759,14,furniture/equipment
+724,25,female,3,own,moderate,,15230,70,repairs
+211,31,male,2,rent,moderate,moderate,2673,20,education
+904,21,male,2,own,moderate,,579,17,car
+667,42,female,2,own,little,moderate,4354,27,vacation/others
+-137,24,male,2,own,rich,,1547,48,radio/TV
+481,39,male,2,own,moderate,moderate,1204,23,education
+586,40,male,3,free,moderate,,770,23,business
+854,21,female,3,own,,little,13439,24,furniture/equipment
+1030,16,male,3,own,little,moderate,7306,23,radio/TV
+329,29,male,1,own,little,,2130,27,furniture/equipment
+378,23,male,2,own,little,little,6494,29,radio/TV
+1105,23,male,2,rent,moderate,little,662,26,radio/TV
+969,69,male,1,own,,rich,4347,26,furniture/equipment
+844,34,female,3,own,,moderate,81,21,radio/TV
+16,32,male,1,own,little,moderate,4347,33,furniture/equipment
+829,25,male,2,own,rich,moderate,968,46,car
+721,37,male,2,free,,moderate,8312,53,radio/TV
+352,52,male,1,own,little,,5319,69,furniture/equipment
+1128,22,male,2,own,little,moderate,1335,43,business
+852,27,male,2,own,rich,moderate,1992,27,radio/TV
+641,28,female,2,rent,little,,352,22,repairs
+801,28,male,1,own,little,,3099,26,car
+450,24,male,2,free,,little,639,37,radio/TV
+860,24,female,2,own,,,2577,14,furniture/equipment
+781,49,male,3,own,moderate,little,2841,28,car
+987,30,male,3,own,little,,18933,3,radio/TV
+129,26,male,3,own,,little,8871,25,car
+323,44,female,1,own,moderate,moderate,1907,66,radio/TV
+546,22,male,2,rent,quite rich,,3938,26,radio/TV
+693,25,female,0,free,little,,2485,22,car
+-22,28,female,2,own,little,,1285,20,furniture/equipment
+778,17,male,3,own,little,little,2767,5,education
+966,32,female,2,own,,,1232,30,domestic appliances
+491,29,male,2,own,little,,1546,23,car
+443,43,male,2,own,,,1376,23,car
+608,22,male,3,rent,quite rich,,1978,25,furniture/equipment
+650,31,female,3,own,,,286,56,radio/TV
+514,52,male,1,rent,little,,5403,68,repairs
+983,20,male,2,rent,little,rich,912,26,furniture/equipment
+874,12,female,2,own,little,moderate,3501,22,car
+454,32,male,2,rent,quite rich,little,355,46,repairs
+496,39,male,3,free,little,,1617,55,education
+632,22,male,2,own,,,1232,54,car
+997,23,male,2,free,moderate,little,16903,21,radio/TV
+185,46,male,1,rent,little,moderate,4344,17,car
+735,18,male,3,rent,,,-54,25,radio/TV
+474,19,male,1,own,little,,12674,13,car
+1095,22,male,2,free,little,moderate,2119,58,furniture/equipment
+375,25,male,2,own,little,little,155,17,education
+1031,20,male,3,rent,quite rich,moderate,750,26,business
+389,43,male,2,own,little,,6041,69,furniture/equipment
+296,17,female,2,own,little,,3441,19,domestic appliances
+562,24,male,2,own,rich,,2746,28,radio/TV
+407,40,female,2,free,little,,1572,23,car
+857,22,male,2,free,moderate,,13225,23,education
+318,35,male,3,own,little,moderate,10495,17,furniture/equipment
+892,20,male,2,free,moderate,,5770,27,radio/TV
+940,21,male,2,own,quite rich,moderate,1134,21,car
+256,33,female,1,rent,quite rich,little,7021,25,car
+985,62,male,3,rent,little,,-143,27,radio/TV
+297,22,male,2,own,quite rich,,1464,17,radio/TV
+448,35,male,2,own,little,little,528,45,car
+344,42,male,3,rent,,little,4122,48,education
+434,24,female,2,own,little,,8355,53,furniture/equipment
+743,17,male,2,rent,,moderate,687,12,radio/TV
+-51,18,male,2,rent,,,3493,24,furniture/equipment
+1167,29,female,2,rent,little,moderate,1590,25,car
+153,29,male,0,own,little,,10234,14,radio/TV
+97,27,male,2,rent,,little,1335,23,car
+116,17,male,2,rent,little,moderate,1129,15,vacation/others
+818,31,male,3,own,little,little,-193,27,radio/TV
+940,20,male,1,own,,,1005,24,radio/TV
+375,27,male,2,own,,moderate,2540,58,car
+168,31,male,3,own,little,,2219,17,radio/TV
+688,19,male,2,rent,,rich,2773,20,radio/TV
+831,34,male,2,free,little,little,2443,21,vacation/others
+1134,19,male,3,own,little,little,1129,48,education
+629,19,male,2,rent,little,rich,3131,26,education
+626,21,female,2,own,quite rich,moderate,1061,64,car
+858,34,male,3,own,little,,2682,20,radio/TV
+945,57,female,3,own,little,little,2021,26,car
+497,24,male,0,own,little,,4334,21,radio/TV
+950,49,male,3,free,little,,223,22,education
+1015,22,male,2,own,rich,,2269,26,car
+33,22,male,0,own,,moderate,226,17,education
+663,27,female,3,own,moderate,moderate,21277,14,car
+934,24,female,3,rent,little,,2548,27,car
+664,24,male,0,own,little,,2972,42,business
+269,29,male,2,free,little,moderate,1870,25,vacation/others
+349,37,male,2,free,little,little,402,13,car
+216,43,male,3,free,little,little,2041,23,car
+193,73,male,2,rent,rich,little,4291,22,business
+82,28,female,3,own,little,,1128,25,car
+655,27,male,1,own,,,3130,17,radio/TV
+977,20,male,2,own,quite rich,,2145,71,car
+282,19,male,2,own,rich,rich,610,11,radio/TV
+654,39,female,2,rent,little,little,13156,14,repairs
+543,18,male,3,free,rich,little,5374,25,repairs
+907,24,female,1,rent,little,,18124,27,business
+419,25,female,3,rent,little,,5177,26,furniture/equipment
+798,24,male,1,own,little,little,1093,45,radio/TV
+946,19,male,2,own,little,moderate,1765,12,radio/TV
+544,29,male,1,own,little,little,-10,28,furniture/equipment
+240,27,male,2,own,little,moderate,1139,27,repairs
+274,36,male,2,rent,moderate,moderate,10480,26,radio/TV
+690,22,male,2,own,little,little,1871,10,car
+252,17,male,2,own,moderate,,1349,11,radio/TV
+274,33,male,1,rent,,little,1151,26,car
+843,41,female,2,rent,little,moderate,1623,25,car
+1108,34,female,1,own,,little,440,21,furniture/equipment
+1018,25,male,2,free,,little,409,34,furniture/equipment
+156,76,female,3,own,little,little,2523,43,radio/TV
+344,21,male,3,own,moderate,moderate,2222,26,radio/TV
+379,33,male,2,free,little,little,1930,50,education
+99,22,male,3,own,moderate,moderate,5250,14,business
+1065,28,male,3,own,little,rich,2011,27,car
+429,19,female,3,own,little,,3466,24,car
+846,26,male,2,free,moderate,moderate,2143,21,car
+406,28,male,2,own,little,,2236,26,education
+889,27,male,2,own,little,,611,27,furniture/equipment
+262,22,male,3,own,,,1851,54,car
+914,22,female,2,own,moderate,,2495,10,radio/TV
+284,29,female,2,own,,little,2392,15,car
+184,25,male,3,own,moderate,moderate,1662,26,business
+1022,30,male,3,free,,rich,1244,27,domestic appliances
+68,28,male,2,own,moderate,little,1528,35,furniture/equipment
+615,18,male,3,own,little,little,13562,25,furniture/equipment
+1038,23,male,1,own,little,,2415,24,radio/TV
+608,20,male,2,own,,,1678,15,repairs
+139,61,female,3,rent,little,moderate,2090,27,radio/TV
+924,21,male,3,free,,little,1382,16,furniture/equipment
+964,22,male,3,own,rich,moderate,2218,27,car
+206,26,female,2,own,little,moderate,4594,25,furniture/equipment
+686,15,male,2,own,rich,little,2080,21,car
+597,29,female,2,own,little,,136,14,radio/TV
+951,29,male,3,own,little,rich,2516,27,car
+383,18,male,3,own,rich,,1639,53,radio/TV
+88,82,male,3,own,moderate,moderate,549,23,radio/TV
+402,27,male,2,rent,,,4953,28,furniture/equipment
+292,35,male,3,own,quite rich,,2650,8,radio/TV
+466,24,male,3,free,little,little,1456,41,car
+1152,22,female,3,own,moderate,moderate,1187,27,car
+826,28,female,2,own,little,little,2239,5,business
+880,15,male,3,rent,,,6655,21,vacation/others
+738,26,male,3,rent,,little,8016,16,furniture/equipment
+842,24,male,2,own,quite rich,moderate,-50,27,radio/TV
+854,49,male,1,free,little,little,2971,31,car
+819,34,female,3,own,moderate,moderate,168,20,car
+830,29,female,3,free,,,22119,26,radio/TV
+1117,30,male,1,own,,,271,77,education
+198,24,male,2,own,quite rich,moderate,2068,17,radio/TV
+673,23,male,2,free,little,little,1720,64,car
+1032,29,male,1,own,little,,10853,26,car
+828,27,male,2,own,rich,rich,2707,13,radio/TV
+866,16,male,2,own,quite rich,,2691,26,car
+43,47,female,3,own,moderate,little,2891,22,business
+974,37,male,3,own,little,,2572,20,car
+906,28,male,1,own,little,moderate,10149,26,business
+303,40,female,3,rent,little,moderate,675,26,radio/TV
+921,21,male,3,own,little,,1298,12,radio/TV
+315,33,male,2,own,little,,3286,24,radio/TV
+813,23,male,2,rent,little,,2150,72,radio/TV
+221,27,male,3,own,little,,1807,46,radio/TV
+831,37,female,2,own,rich,,1291,18,radio/TV
+785,21,male,3,free,little,little,2283,38,furniture/equipment
+108,22,female,3,own,,,2955,25,education
+286,19,female,1,rent,little,little,2745,70,car
+376,47,male,3,rent,moderate,moderate,2077,6,car
+1103,26,male,3,own,little,moderate,3146,56,radio/TV
+563,25,male,1,own,little,,2145,20,furniture/equipment
+883,21,male,2,own,little,,5458,19,repairs
+-205,30,male,2,own,quite rich,,-237,22,education
+818,31,female,2,own,moderate,,959,25,radio/TV
+714,29,male,2,own,little,,849,25,car
+813,23,male,1,own,little,,2235,15,car
+402,29,female,2,own,,little,2642,41,car
+519,23,female,2,own,,,2666,24,education
+214,26,male,3,own,little,,5038,26,radio/TV
+1190,25,male,2,own,little,moderate,2628,23,radio/TV
+863,21,male,2,free,little,,16177,11,car
+827,21,male,3,own,little,moderate,2724,14,repairs
+211,23,male,1,own,little,moderate,1745,13,car
+381,23,female,2,rent,,,2780,17,car
+542,51,male,3,rent,little,,3929,54,education
+825,20,male,3,own,moderate,,8370,37,domestic appliances
+704,32,female,3,rent,little,moderate,19380,12,domestic appliances
+850,23,male,2,own,little,,6045,15,furniture/equipment
+441,20,male,3,free,rich,rich,2701,22,furniture/equipment
+479,63,male,3,own,little,,130,44,business
+-227,45,male,1,free,moderate,little,1730,26,radio/TV
+920,25,male,3,own,little,rich,2672,39,vacation/others
+946,23,male,1,free,moderate,little,2171,26,vacation/others
+199,38,male,2,own,little,,4732,19,car
+452,25,female,2,rent,,,14853,75,radio/TV
+850,26,male,1,own,,,2116,24,repairs
+840,34,male,2,free,little,rich,5348,69,furniture/equipment
+1069,32,male,3,free,little,,2056,20,car
+996,24,male,2,rent,little,,1012,61,car
+204,17,male,3,own,little,,1976,25,car
+528,28,male,1,own,,,16603,20,car
+461,30,female,2,own,rich,,1067,26,car
+1014,49,male,2,free,quite rich,,21184,49,vacation/others
+382,32,female,2,own,little,,891,24,car
+278,32,male,3,own,little,,5476,36,education
+844,24,male,2,own,quite rich,,9651,25,furniture/equipment
+238,31,female,2,own,moderate,,8518,22,radio/TV
+1029,34,female,2,free,little,moderate,15594,24,car
+307,36,male,3,own,little,,1838,23,repairs
+398,33,female,3,own,little,little,2168,21,car
+991,37,male,1,own,little,little,2354,5,car
+412,25,female,3,own,little,moderate,2319,24,car
+488,25,male,3,own,little,,1257,24,car
+543,43,female,3,own,little,,8718,43,furniture/equipment
+954,34,male,1,free,,,1784,23,car
+240,30,female,1,own,little,moderate,20833,9,radio/TV
+1184,19,male,3,rent,rich,,874,15,car
+430,31,male,2,rent,moderate,,3753,20,car
+952,21,male,3,free,little,little,2003,8,business
+376,22,male,2,own,little,little,241,20,furniture/equipment
+549,35,male,1,free,moderate,,1451,22,education
+638,24,male,3,rent,quite rich,little,3332,27,car
+918,18,male,2,own,little,,2020,4,furniture/equipment
+966,34,female,1,rent,moderate,,2704,64,radio/TV
+600,29,male,3,free,,little,2577,10,furniture/equipment
+97,19,male,3,own,little,little,12826,10,education
+867,16,female,1,own,quite rich,,3111,25,car
+767,30,male,2,rent,,moderate,2431,27,car
+438,21,male,2,own,little,little,4712,25,business
+461,27,male,2,own,rich,,447,15,furniture/equipment
+946,28,male,3,own,little,,1941,68,radio/TV
+748,22,male,3,own,little,little,14019,45,radio/TV
+508,24,male,3,free,little,rich,2404,28,radio/TV
+915,23,male,2,own,little,little,2073,25,radio/TV
+201,38,male,3,rent,moderate,moderate,2041,70,car
+1180,25,female,2,free,little,,1271,12,furniture/equipment
+938,21,female,2,rent,quite rich,rich,1975,17,business
+946,18,male,1,own,,,2893,17,car
+476,21,male,2,own,moderate,,9445,25,car
+472,40,male,2,own,,,590,33,furniture/equipment
+1089,49,male,3,own,quite rich,,15848,25,car
+875,19,male,2,own,little,,1851,26,vacation/others
+802,32,male,2,free,rich,little,2826,56,car
+682,21,male,3,own,little,little,7012,22,furniture/equipment
+999,33,male,1,own,little,moderate,-337,24,car
+729,23,male,3,own,little,rich,1747,56,radio/TV
+127,34,male,2,own,little,,17969,18,car
+1027,31,male,1,own,quite rich,little,1521,27,furniture/equipment
+445,34,female,2,own,moderate,,3381,45,furniture/equipment
+943,21,male,3,own,,,1476,45,car
+855,19,female,2,rent,little,moderate,1120,14,education
+678,36,male,2,own,little,little,1873,27,education
+1069,18,male,2,own,little,,9709,23,radio/TV
+508,66,male,2,free,,little,4587,19,car
+297,17,male,2,rent,little,,1652,25,furniture/equipment
+-13,21,male,3,free,little,,1184,27,business
+895,31,male,2,own,moderate,moderate,2498,23,car
+285,15,male,3,own,little,little,1932,25,car
+450,23,male,2,free,little,moderate,3240,15,car
+620,21,male,1,own,,moderate,6919,25,radio/TV
+670,28,male,3,own,little,,628,68,radio/TV
+558,19,male,3,own,,,626,22,radio/TV
+662,31,male,3,free,rich,moderate,2557,19,furniture/equipment
+907,46,male,1,own,little,,5051,26,furniture/equipment
+781,18,male,3,own,little,,3917,17,radio/TV
+846,19,female,2,own,little,little,8794,9,radio/TV
+1046,38,male,3,free,little,little,6110,25,car
+927,26,male,1,rent,little,,2670,20,radio/TV
+258,42,male,3,own,little,little,13744,22,furniture/equipment

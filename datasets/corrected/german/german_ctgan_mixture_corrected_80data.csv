@@ -1,0 +1,477 @@
+Unnamed: 0,Age,Sex,Job,Housing,Saving accounts,Checking account,Credit amount,Duration,Purpose,Risk,fake
+803.0,35,male,2,own,,,976,12,radio/TV,good,0
+668.0,43,male,2,rent,little,little,4843,12,car,bad,0
+532.0,41,male,2,rent,little,,1503,12,car,good,0
+,25,female,2,rent,little,,130,6,radio/TV,good,1
+650.0,50,male,3,free,little,little,7476,48,education,good,0
+965.0,26,female,2,own,,moderate,1715,30,radio/TV,good,0
+,28,female,2,rent,little,little,1533,14,education,good,1
+332.0,24,female,3,own,moderate,moderate,7408,60,car,bad,0
+690.0,25,male,2,own,little,little,975,15,furniture/equipment,good,0
+947.0,38,male,3,own,,,2859,12,car,good,0
+528.0,31,male,2,rent,little,little,2302,36,radio/TV,bad,0
+623.0,22,female,2,rent,little,little,1858,12,furniture/equipment,good,0
+572.0,26,female,3,rent,,,5433,24,car,good,0
+,41,female,2,own,little,moderate,3292,21,repairs,good,1
+816.0,62,male,2,own,quite rich,,1338,6,domestic appliances,good,0
+429.0,55,female,0,free,little,little,1190,18,repairs,bad,0
+737.0,35,male,1,own,moderate,little,4380,18,car,good,0
+503.0,38,male,2,own,moderate,moderate,1216,24,radio/TV,bad,0
+392.0,39,male,3,free,little,little,3249,36,car,good,0
+220.0,26,male,1,own,little,moderate,625,12,radio/TV,good,0
+724.0,21,female,2,rent,little,,2570,27,car,bad,0
+682.0,33,male,2,own,little,,1478,15,radio/TV,good,0
+,21,female,2,rent,little,,2340,24,education,good,1
+730.0,33,male,2,own,little,moderate,6403,24,radio/TV,good,0
+557.0,29,female,2,own,,,5003,21,car,bad,0
+,35,female,2,rent,,little,1552,0,car,good,1
+308.0,24,female,2,own,little,moderate,1237,8,furniture/equipment,bad,0
+459.0,32,male,2,own,little,,4594,18,radio/TV,good,0
+,31,female,2,rent,moderate,,-37,12,car,good,1
+,57,female,2,rent,little,little,2290,26,furniture/equipment,good,1
+337.0,24,female,2,rent,,little,1275,15,domestic appliances,bad,0
+,38,female,2,own,,little,2162,13,furniture/equipment,bad,1
+,44,female,2,own,little,,1218,12,car,good,1
+212.0,50,male,2,own,little,little,5293,27,business,bad,0
+,32,female,2,rent,little,moderate,1629,5,radio/TV,good,1
+379.0,52,female,1,own,moderate,,362,6,car,good,0
+342.0,25,male,2,rent,quite rich,moderate,3213,18,radio/TV,good,0
+953.0,26,female,3,own,little,,10974,36,furniture/equipment,bad,0
+752.0,23,female,1,rent,moderate,moderate,841,12,business,good,0
+,33,female,2,free,,,5447,13,car,good,1
+858.0,29,female,2,own,little,little,3959,15,car,bad,0
+25.0,36,male,1,own,little,little,1374,6,furniture/equipment,good,0
+472.0,28,male,1,own,little,little,654,9,car,bad,0
+,25,female,2,own,,,944,55,car,good,1
+,48,female,2,own,,little,2119,26,business,bad,1
+837.0,23,female,1,rent,little,,601,4,furniture/equipment,good,0
+591.0,42,female,2,rent,,moderate,1965,24,car,good,0
+,77,female,2,rent,,moderate,3138,11,domestic appliances,bad,1
+307.0,33,male,1,own,moderate,little,727,12,radio/TV,bad,0
+,35,female,2,rent,rich,little,393,24,education,bad,1
+56.0,52,male,3,own,,moderate,6468,12,radio/TV,bad,0
+499.0,28,male,2,own,moderate,rich,1323,6,car,good,0
+700.0,29,female,1,rent,quite rich,,1123,12,furniture/equipment,bad,0
+,30,female,2,own,little,little,1262,24,car,good,1
+377.0,36,male,2,free,,,846,7,radio/TV,good,0
+,27,female,2,own,little,,5210,12,car,good,1
+715.0,63,male,2,own,,,7596,30,car,good,0
+40.0,30,male,3,own,quite rich,,2333,30,radio/TV,good,0
+,52,female,2,own,little,,4714,17,education,good,1
+970.0,22,male,2,own,moderate,moderate,1514,15,repairs,good,0
+,32,female,1,free,little,,2703,48,car,good,1
+,32,female,2,own,little,,2668,14,car,good,1
+,51,female,2,own,rich,little,2475,5,car,good,1
+980.0,49,male,2,own,little,moderate,8386,30,furniture/equipment,bad,0
+148.0,28,male,2,own,little,little,5371,36,furniture/equipment,good,0
+917.0,68,male,3,own,little,little,14896,6,car,bad,0
+749.0,33,male,2,own,little,,3029,15,car,good,0
+,30,female,2,own,little,little,253,21,car,bad,1
+891.0,46,male,2,own,little,,1829,15,radio/TV,good,0
+120.0,25,female,2,own,little,little,1835,21,radio/TV,bad,0
+104.0,26,male,2,rent,,,2445,12,car,good,0
+475.0,26,female,2,rent,little,little,3114,18,furniture/equipment,bad,0
+702.0,47,female,2,free,moderate,rich,1377,24,radio/TV,good,0
+256.0,35,male,1,own,little,,2684,24,radio/TV,good,0
+620.0,27,male,2,own,little,moderate,3652,21,business,good,0
+,42,female,1,own,little,,2831,12,furniture/equipment,bad,1
+29.0,63,male,2,own,little,little,6836,60,business,bad,0
+,50,female,2,own,little,moderate,2761,25,repairs,good,1
+,47,female,2,own,moderate,little,2058,14,car,bad,1
+774.0,66,male,0,free,quite rich,rich,1480,12,car,good,0
+522.0,53,male,2,free,little,little,7119,48,furniture/equipment,bad,0
+109.0,35,male,2,own,quite rich,moderate,1410,14,business,good,0
+18.0,44,female,3,free,little,moderate,12579,24,car,bad,0
+822.0,41,male,2,own,little,little,2712,36,furniture/equipment,bad,0
+776.0,37,male,2,own,little,,3535,36,car,good,0
+,18,female,2,rent,moderate,moderate,4085,20,furniture/equipment,good,1
+735.0,29,female,0,own,,moderate,3990,36,domestic appliances,good,0
+263.0,57,female,1,free,little,,2748,12,education,good,0
+437.0,37,female,2,own,rich,,1287,24,car,good,0
+716.0,40,male,2,own,,,3077,30,radio/TV,good,0
+,26,female,2,own,moderate,little,11912,46,car,good,1
+354.0,46,male,2,free,quite rich,,727,10,education,good,0
+908.0,46,female,1,own,little,,3594,15,car,good,0
+798.0,54,male,2,own,,,717,24,car,good,0
+,54,female,3,own,little,little,4804,10,domestic appliances,good,1
+,23,female,2,own,quite rich,little,6995,4,radio/TV,good,1
+12.0,22,female,2,own,little,moderate,1567,12,radio/TV,good,0
+,31,female,2,own,little,,575,6,car,good,1
+,52,female,2,own,quite rich,little,737,16,repairs,good,1
+,36,female,3,rent,little,,2675,10,radio/TV,bad,1
+670.0,27,male,1,own,moderate,,4139,24,business,good,0
+177.0,52,male,2,own,quite rich,little,338,6,radio/TV,good,0
+671.0,31,male,2,own,moderate,,5742,36,business,good,0
+828.0,47,male,2,free,,little,8335,36,car,bad,0
+461.0,36,male,2,own,little,little,1721,15,car,good,0
+777.0,25,female,2,own,little,little,3509,18,radio/TV,good,0
+984.0,30,male,1,own,little,,2028,24,furniture/equipment,good,0
+304.0,44,male,2,free,quite rich,,10127,48,car,bad,0
+905.0,20,male,3,rent,little,little,1107,12,radio/TV,good,0
+415.0,35,male,2,own,little,,5842,36,car,good,0
+536.0,75,female,3,own,,little,1374,6,car,good,0
+124.0,27,female,2,rent,,moderate,1924,18,furniture/equipment,bad,0
+,42,female,2,own,little,moderate,1120,28,car,good,1
+242.0,24,male,2,free,little,little,4605,48,car,bad,0
+,33,female,2,own,quite rich,,5448,21,furniture/equipment,good,1
+,37,female,2,own,little,moderate,1378,3,education,good,1
+172.0,34,female,3,own,little,moderate,2064,24,furniture/equipment,bad,0
+617.0,37,male,2,rent,little,little,3676,6,car,good,0
+,27,female,2,own,little,moderate,842,8,furniture/equipment,good,1
+567.0,34,male,2,own,rich,,2578,24,radio/TV,good,0
+,52,female,2,own,little,moderate,2905,9,radio/TV,bad,1
+,29,female,2,rent,moderate,,111,26,radio/TV,good,1
+138.0,35,male,2,own,,moderate,2728,15,radio/TV,good,0
+161.0,30,female,2,own,little,,1055,18,car,good,0
+599.0,32,male,2,free,little,,3863,24,business,good,0
+400.0,39,male,2,own,little,,1473,18,radio/TV,good,0
+807.0,65,male,2,own,,,930,12,radio/TV,good,0
+686.0,27,male,2,own,,rich,1347,10,radio/TV,good,0
+,36,female,2,own,moderate,little,895,19,car,bad,1
+409.0,28,male,2,own,quite rich,rich,939,12,car,bad,0
+853.0,32,male,1,free,little,little,1442,18,car,bad,0
+504.0,24,female,2,rent,little,little,1207,24,car,bad,0
+201.0,27,male,1,own,little,little,1168,12,car,good,0
+,36,female,2,own,little,,4108,25,car,good,1
+548.0,24,female,1,own,little,little,626,12,radio/TV,bad,0
+,36,female,2,rent,moderate,little,652,21,radio/TV,bad,1
+609.0,45,male,2,free,,,1300,15,car,good,0
+,52,female,2,own,little,little,4345,20,car,bad,1
+786.0,40,male,2,own,quite rich,,2675,22,radio/TV,good,0
+809.0,26,female,0,rent,little,moderate,1778,15,car,bad,0
+,29,female,2,own,,rich,5218,21,furniture/equipment,bad,1
+192.0,36,male,2,own,little,moderate,3915,27,business,bad,0
+,27,female,2,own,little,rich,3049,27,radio/TV,bad,1
+827.0,36,male,2,own,little,,4165,18,business,bad,0
+493.0,38,male,2,own,,moderate,368,6,radio/TV,good,0
+511.0,32,male,3,free,little,,4686,36,car,good,0
+187.0,68,male,0,free,little,moderate,1175,16,car,good,0
+345.0,43,female,1,own,little,,1459,15,radio/TV,good,0
+637.0,21,male,2,own,little,,15653,60,radio/TV,good,0
+67.0,22,male,2,own,rich,moderate,1007,12,car,good,0
+505.0,27,male,1,own,,,1309,10,car,bad,0
+913.0,28,male,2,own,rich,,2142,11,business,good,0
+,43,female,2,own,,little,2113,6,education,bad,1
+890.0,43,male,3,own,little,little,2442,27,business,good,0
+,56,female,1,own,little,,2256,26,car,good,1
+731.0,21,male,1,rent,little,little,1987,24,radio/TV,bad,0
+821.0,24,male,2,own,little,rich,3016,12,radio/TV,good,0
+253.0,35,male,2,own,moderate,,4151,24,furniture/equipment,good,0
+423.0,34,male,3,own,moderate,,1591,21,furniture/equipment,good,0
+443.0,41,male,1,own,little,,719,12,education,bad,0
+745.0,28,male,1,own,little,little,1797,13,business,good,0
+102.0,24,female,2,own,little,,932,6,radio/TV,good,0
+100.0,41,male,1,rent,moderate,,1469,24,car,good,0
+35.0,25,male,1,own,little,moderate,4746,45,radio/TV,bad,0
+13.0,60,male,1,own,little,little,1199,24,car,bad,0
+,17,female,2,free,little,moderate,128,25,repairs,good,1
+829.0,38,male,2,free,,moderate,6681,48,business,good,0
+867.0,42,male,2,own,little,,3331,12,furniture/equipment,good,0
+327.0,34,female,2,own,rich,,1525,24,car,good,0
+238.0,35,female,2,own,little,,1291,12,radio/TV,good,0
+83.0,58,female,1,own,little,little,1755,24,vacation/others,good,0
+,31,female,2,free,little,little,1470,24,car,good,1
+371.0,33,male,2,own,little,,6070,18,radio/TV,good,0
+912.0,25,female,2,own,,moderate,2991,30,radio/TV,good,0
+,33,female,2,own,little,,5540,19,car,good,1
+,27,female,2,own,little,,2048,23,car,bad,1
+128.0,34,male,3,own,little,moderate,1860,12,car,good,0
+589.0,60,male,2,own,little,little,2246,12,furniture/equipment,bad,0
+,71,female,2,own,little,,1196,9,car,good,1
+,53,female,1,own,little,,6402,21,education,good,1
+,31,female,2,own,little,little,2226,18,car,good,1
+750.0,49,female,2,own,little,little,428,6,furniture/equipment,good,0
+78.0,39,male,1,own,,,9436,54,car,good,0
+300.0,54,female,0,own,little,,672,6,car,good,0
+,81,female,2,own,little,,7785,27,car,good,1
+766.0,31,male,1,own,little,little,3108,30,furniture/equipment,bad,0
+,53,female,2,own,little,,3492,21,radio/TV,good,1
+893.0,34,male,2,own,little,moderate,5800,36,car,good,0
+343.0,33,male,3,own,little,moderate,4439,18,business,good,0
+775.0,25,female,2,rent,,little,1371,24,car,bad,0
+476.0,24,male,2,own,quite rich,,2569,39,car,good,0
+269.0,25,male,2,own,,,999,24,radio/TV,good,0
+981.0,33,male,3,rent,little,,4844,48,business,bad,0
+,49,female,2,own,little,little,4465,22,radio/TV,bad,1
+,59,female,2,free,rich,moderate,2601,21,repairs,good,1
+134.0,21,female,2,own,moderate,,10144,60,radio/TV,good,0
+,24,female,2,rent,,moderate,4834,14,radio/TV,good,1
+,25,female,2,rent,little,,1186,28,furniture/equipment,bad,1
+629.0,64,male,1,own,,,3832,9,education,good,0
+,59,female,2,own,little,little,9543,30,repairs,bad,1
+586.0,36,male,2,rent,little,little,2799,9,car,good,0
+537.0,37,female,2,own,little,moderate,3612,18,furniture/equipment,good,0
+920.0,28,female,2,own,little,,1817,18,furniture/equipment,good,0
+817.0,24,female,2,rent,little,,1554,6,radio/TV,good,0
+868.0,37,male,2,own,,,7409,36,business,good,0
+889.0,40,male,2,rent,,,7824,28,car,good,0
+152.0,24,male,2,own,little,rich,5848,36,radio/TV,good,0
+94.0,54,male,2,own,rich,moderate,1318,12,car,good,0
+685.0,34,male,2,free,,,6527,60,car,good,0
+921.0,37,male,3,own,quite rich,,12749,48,radio/TV,good,0
+,32,female,2,own,rich,moderate,1690,21,car,bad,1
+288.0,49,female,2,own,little,moderate,1092,12,radio/TV,good,0
+364.0,25,male,0,own,little,little,2473,18,furniture/equipment,bad,0
+675.0,26,female,3,rent,little,,4530,30,radio/TV,good,0
+943.0,42,male,1,own,little,,1455,4,car,good,0
+,61,female,2,own,little,,528,12,furniture/equipment,good,1
+681.0,37,male,2,free,,,2279,12,radio/TV,good,0
+847.0,28,male,2,own,little,,1249,24,car,good,0
+,34,female,2,own,little,little,1189,10,radio/TV,bad,1
+151.0,38,male,2,own,little,,1924,10,radio/TV,good,0
+357.0,26,male,3,own,little,,4463,36,radio/TV,bad,0
+851.0,43,male,2,own,,,4042,24,car,good,0
+410.0,20,female,2,own,little,moderate,1967,24,radio/TV,good,0
+,23,female,2,own,little,,1831,29,radio/TV,good,1
+898.0,33,female,1,rent,,,2186,15,furniture/equipment,good,0
+82.0,24,female,1,rent,moderate,,1568,18,business,good,0
+935.0,30,male,3,own,moderate,moderate,1919,30,radio/TV,bad,0
+,76,female,2,own,,moderate,2136,7,education,good,1
+,22,female,2,own,,rich,2301,12,furniture/equipment,bad,1
+514.0,54,male,2,own,,,2255,24,car,good,0
+988.0,29,male,3,free,little,little,6579,24,car,good,0
+,41,female,3,own,quite rich,rich,3373,12,car,good,1
+,26,female,2,own,little,moderate,2109,39,car,good,1
+,25,female,2,own,little,moderate,7071,11,car,good,1
+281.0,50,male,2,own,little,,1574,12,furniture/equipment,good,0
+,26,female,2,own,little,moderate,-161,24,radio/TV,good,1
+,54,female,1,rent,little,moderate,1933,28,car,bad,1
+,20,female,2,rent,little,little,972,20,radio/TV,bad,1
+,57,female,2,own,little,rich,1099,18,car,good,1
+158.0,38,male,2,own,moderate,moderate,3512,24,car,good,0
+552.0,34,male,2,own,little,little,6999,48,radio/TV,bad,0
+188.0,20,male,2,own,moderate,little,674,12,radio/TV,bad,0
+,32,female,1,own,little,,1413,24,furniture/equipment,bad,1
+334.0,23,male,2,rent,little,little,4110,24,furniture/equipment,bad,0
+,43,female,2,own,little,,3186,7,radio/TV,good,1
+,33,female,2,own,little,,7588,25,car,good,1
+330.0,75,male,3,free,little,little,6615,24,car,good,0
+33.0,57,male,1,rent,,,1264,12,business,good,0
+691.0,25,female,1,own,moderate,moderate,2631,15,repairs,good,0
+950.0,40,male,0,own,little,moderate,3590,18,business,good,0
+,52,female,1,own,little,little,1231,13,car,good,1
+321.0,32,male,2,own,little,little,1938,24,radio/TV,bad,0
+,28,female,2,own,moderate,,1202,14,furniture/equipment,good,1
+52.0,25,male,2,own,little,,1262,12,radio/TV,good,0
+347.0,23,female,0,rent,quite rich,moderate,3758,24,radio/TV,good,0
+838.0,63,male,2,own,little,little,2957,24,car,good,0
+37.0,37,male,2,own,little,rich,2100,18,radio/TV,bad,0
+772.0,36,male,3,own,little,,3275,21,car,good,0
+454.0,31,male,2,own,little,little,4817,24,car,bad,0
+959.0,30,male,2,free,moderate,moderate,3069,24,furniture/equipment,good,0
+,50,female,2,rent,little,,1938,12,business,bad,1
+404.0,43,male,2,own,,moderate,2899,18,car,good,0
+579.0,27,male,1,own,little,,937,24,education,good,0
+,66,female,-1,own,moderate,,2794,20,furniture/equipment,bad,1
+258.0,23,female,2,own,moderate,,3812,15,car,good,0
+98.0,36,male,2,own,little,moderate,2337,36,radio/TV,good,0
+744.0,30,male,3,own,,little,14179,39,furniture/equipment,good,0
+396.0,55,female,3,free,little,little,2578,12,furniture/equipment,good,0
+200.0,52,male,2,own,quite rich,,936,9,education,good,0
+566.0,36,male,2,own,little,little,1372,12,car,bad,0
+,39,female,2,rent,moderate,moderate,842,17,furniture/equipment,good,1
+600.0,45,female,2,own,little,moderate,2329,7,radio/TV,good,0
+301.0,42,female,2,own,little,moderate,3804,36,radio/TV,bad,0
+401.0,28,male,2,own,,moderate,1887,18,business,good,0
+870.0,40,female,2,own,quite rich,,7678,36,furniture/equipment,good,0
+182.0,40,male,1,own,,little,1647,21,car,bad,0
+527.0,42,male,1,own,little,,1503,4,radio/TV,good,0
+622.0,38,male,2,own,,,3914,48,business,bad,0
+233.0,25,male,1,own,little,moderate,866,18,radio/TV,good,0
+,27,female,2,own,little,little,1608,4,vacation/others,good,1
+422.0,47,male,1,own,little,moderate,958,12,car,good,0
+285.0,35,female,1,own,little,little,10722,47,car,good,0
+,60,female,2,own,,little,166,11,car,good,1
+,43,female,2,rent,little,,4801,10,domestic appliances,bad,1
+639.0,26,male,2,own,little,little,4370,42,radio/TV,bad,0
+,46,female,2,own,little,,2770,36,radio/TV,good,1
+169.0,31,male,2,own,little,moderate,1935,24,business,bad,0
+747.0,37,female,1,own,little,little,1274,12,car,bad,0
+695.0,50,male,2,rent,quite rich,,1236,6,car,good,0
+723.0,66,female,1,own,quite rich,moderate,790,9,radio/TV,good,0
+818.0,43,male,3,own,little,little,15857,36,vacation/others,good,0
+594.0,40,male,3,own,,little,1358,24,vacation/others,bad,0
+657.0,37,male,2,own,,,10222,48,radio/TV,good,0
+113.0,25,female,2,own,little,,7855,36,car,bad,0
+677.0,24,male,2,own,moderate,moderate,5595,72,radio/TV,bad,0
+186.0,74,female,3,free,little,moderate,5129,9,car,bad,0
+394.0,31,male,3,own,little,,2406,9,furniture/equipment,good,0
+22.0,48,male,1,rent,little,little,2241,10,car,good,0
+,57,female,1,own,little,,1912,15,car,bad,1
+,29,female,2,own,quite rich,moderate,3449,6,furniture/equipment,good,1
+132.0,27,male,1,own,little,,2708,15,furniture/equipment,good,0
+940.0,45,male,3,own,,,3527,12,car,good,0
+225.0,27,male,2,own,little,,2613,36,repairs,good,0
+805.0,24,male,2,own,little,little,9271,36,car,bad,0
+428.0,20,male,2,own,little,,1313,9,furniture/equipment,good,0
+,32,female,2,own,,moderate,2366,14,business,good,1
+39.0,24,male,2,own,little,moderate,458,9,radio/TV,good,0
+224.0,30,male,2,own,little,,4657,15,car,good,0
+,21,female,2,own,little,rich,15140,11,car,good,1
+159.0,34,male,1,own,,,1898,6,radio/TV,good,0
+241.0,51,male,2,own,little,,1595,6,radio/TV,good,0
+291.0,28,male,3,rent,little,moderate,9398,36,car,bad,0
+,25,female,2,own,little,little,2280,18,business,good,1
+595.0,32,female,1,own,moderate,moderate,931,6,car,bad,0
+699.0,40,male,3,rent,little,rich,1905,15,education,good,0
+355.0,23,male,1,own,little,moderate,1246,24,car,bad,0
+704.0,32,female,2,own,little,moderate,2528,27,business,good,0
+641.0,38,male,1,own,little,moderate,1308,15,repairs,good,0
+,25,female,3,own,rich,,2277,5,domestic appliances,good,1
+863.0,32,male,1,own,rich,,4526,27,furniture/equipment,good,0
+597.0,36,male,1,own,little,moderate,4241,24,business,bad,0
+,48,female,2,own,little,moderate,838,9,car,good,1
+455.0,29,female,3,own,little,,2679,24,car,good,0
+167.0,20,female,2,own,rich,moderate,1577,11,furniture/equipment,good,0
+117.0,27,female,2,rent,,little,2132,10,furniture/equipment,good,0
+,43,female,2,rent,,moderate,851,6,car,good,1
+425.0,21,male,2,rent,little,moderate,2779,18,car,good,0
+,33,female,2,own,little,moderate,2370,19,business,good,1
+248.0,26,male,2,own,little,rich,1925,24,furniture/equipment,good,0
+,51,female,2,own,,little,4912,23,domestic appliances,bad,1
+,38,female,2,own,rich,,2110,15,radio/TV,good,1
+575.0,24,female,2,own,little,,2788,15,furniture/equipment,good,0
+20.0,48,male,2,own,little,,2134,9,car,good,0
+469.0,35,male,1,own,little,,4679,24,car,good,0
+565.0,23,female,2,rent,moderate,moderate,1553,24,radio/TV,good,0
+649.0,40,male,1,rent,little,little,684,12,education,bad,0
+,51,female,2,own,little,,635,22,radio/TV,bad,1
+,33,female,1,own,,rich,4885,19,car,good,1
+854.0,45,male,2,own,little,,10875,36,car,good,0
+815.0,54,female,2,rent,little,moderate,7432,36,car,good,0
+952.0,28,female,2,rent,quite rich,moderate,4113,24,car,bad,0
+708.0,25,female,2,own,little,moderate,1206,9,radio/TV,good,0
+,56,female,2,own,,moderate,1427,15,radio/TV,good,1
+544.0,61,male,1,own,little,,1255,12,car,good,0
+302.0,37,male,1,own,,rich,1344,24,car,bad,0
+,26,female,2,own,little,moderate,2152,1,radio/TV,bad,1
+642.0,40,male,3,own,moderate,,4623,15,education,bad,0
+721.0,24,female,2,rent,rich,moderate,433,6,education,bad,0
+985.0,25,female,2,rent,little,little,1433,15,furniture/equipment,good,0
+388.0,27,male,2,own,quite rich,moderate,2326,15,business,good,0
+266.0,36,male,2,own,,,6304,36,business,good,0
+585.0,20,female,2,rent,little,little,2039,18,furniture/equipment,bad,0
+911.0,25,female,1,own,little,moderate,4736,24,furniture/equipment,bad,0
+,48,female,2,own,little,little,765,10,business,bad,1
+162.0,36,male,2,own,quite rich,,1262,15,domestic appliances,good,0
+977.0,42,male,2,own,,moderate,2427,18,business,good,0
+549.0,35,male,2,free,,,8858,48,car,good,0
+992.0,23,male,1,rent,,little,1936,18,radio/TV,good,0
+756.0,74,male,0,own,little,rich,1299,6,car,good,0
+119.0,36,male,3,own,quite rich,moderate,2366,12,car,good,0
+888.0,34,male,3,own,little,,6614,36,car,good,0
+447.0,35,male,2,own,little,moderate,2576,7,radio/TV,good,0
+42.0,44,male,1,own,little,moderate,6204,18,repairs,good,0
+,51,female,2,own,little,little,10267,20,furniture/equipment,bad,1
+,41,female,2,own,,little,1391,11,car,good,1
+244.0,35,female,1,own,quite rich,,3447,12,education,good,0
+329.0,28,male,2,own,little,moderate,1068,6,radio/TV,good,0
+974.0,33,female,2,own,little,,2831,30,radio/TV,good,0
+,43,female,2,rent,little,,1127,9,radio/TV,bad,1
+564.0,37,male,3,own,,moderate,4712,24,business,good,0
+516.0,40,male,1,own,little,little,1361,6,car,good,0
+445.0,41,female,1,rent,,,1244,9,education,good,0
+574.0,27,male,1,own,little,moderate,1082,9,radio/TV,good,0
+431.0,29,male,3,own,little,moderate,11328,24,vacation/others,bad,0
+879.0,36,male,2,own,,,6742,30,radio/TV,good,0
+,39,female,3,own,little,,5203,15,car,bad,1
+338.0,28,male,2,own,little,little,4169,24,furniture/equipment,good,0
+,30,female,3,rent,little,moderate,4898,5,radio/TV,bad,1
+,41,female,2,own,little,little,5645,8,car,good,1
+7.0,35,male,3,rent,little,moderate,6948,36,car,good,0
+678.0,64,male,1,rent,little,little,2384,24,radio/TV,good,0
+656.0,41,male,1,own,little,moderate,888,12,car,bad,0
+,24,female,2,own,little,moderate,2603,13,furniture/equipment,good,1
+195.0,34,female,3,own,little,moderate,1501,9,education,bad,0
+75.0,66,male,3,free,little,little,1526,12,car,good,0
+207.0,26,male,2,own,little,moderate,1424,12,domestic appliances,good,0
+,20,female,2,own,moderate,moderate,1989,4,furniture/equipment,bad,1
+85.0,29,female,3,own,little,,1412,12,business,good,0
+121.0,41,female,3,rent,little,,3868,24,car,good,0
+348.0,34,male,1,own,moderate,,1743,6,business,good,0
+87.0,47,male,2,free,moderate,moderate,12612,36,education,bad,0
+808.0,55,male,3,free,little,moderate,9283,42,car,good,0
+349.0,32,male,2,free,rich,moderate,1136,9,education,bad,0
+49.0,28,female,2,own,moderate,,2073,12,radio/TV,good,0
+802.0,24,female,2,own,little,little,4272,20,furniture/equipment,good,0
+948.0,43,male,1,own,little,,1533,18,furniture/equipment,bad,0
+114.0,35,male,2,own,quite rich,little,1680,12,radio/TV,good,0
+997.0,38,male,2,own,little,,804,12,radio/TV,good,0
+405.0,22,male,2,own,little,moderate,2039,24,radio/TV,bad,0
+951.0,24,male,2,own,little,little,2145,36,business,bad,0
+84.0,52,male,1,own,little,little,2315,10,radio/TV,good,0
+739.0,26,female,1,rent,moderate,moderate,4280,30,business,bad,0
+761.0,24,female,2,rent,little,little,2124,18,furniture/equipment,bad,0
+211.0,45,female,1,own,,,3835,36,radio/TV,good,0
+72.0,51,male,3,free,little,little,1164,8,vacation/others,good,0
+217.0,23,male,2,own,little,rich,3913,36,radio/TV,good,0
+,55,female,2,rent,quite rich,,3068,35,car,bad,1
+19.0,31,male,2,own,quite rich,,3430,24,radio/TV,good,0
+160.0,36,male,2,own,moderate,,2872,24,radio/TV,good,0
+562.0,29,female,2,own,little,rich,683,6,radio/TV,good,0
+130.0,24,female,2,own,,moderate,8487,48,car,good,0
+,28,female,2,rent,little,little,1244,17,car,bad,1
+,44,female,2,own,little,little,19525,5,radio/TV,good,1
+197.0,27,female,2,rent,moderate,moderate,951,12,furniture/equipment,bad,0
+,40,female,1,own,little,moderate,1205,18,business,good,1
+265.0,37,male,2,own,little,moderate,802,15,radio/TV,bad,0
+,35,female,1,own,little,,2742,34,radio/TV,good,1
+,50,female,1,own,little,little,6013,26,car,good,1
+89.0,28,male,2,own,little,little,1108,12,repairs,bad,0
+374.0,60,female,3,free,moderate,moderate,14782,60,vacation/others,bad,0
+,50,female,2,own,rich,,1594,25,car,good,1
+111.0,23,female,2,rent,little,rich,392,15,education,good,0
+375.0,37,female,2,rent,little,little,7685,48,business,bad,0
+326.0,49,male,2,rent,,,5801,12,furniture/equipment,good,0
+203.0,21,male,2,rent,little,little,902,12,education,bad,0
+,42,female,2,own,little,moderate,1776,0,car,bad,1
+125.0,30,male,2,own,little,little,2121,12,car,good,0
+866.0,27,female,2,own,little,little,2389,18,radio/TV,good,0
+479.0,44,male,2,own,little,little,1478,15,furniture/equipment,good,0
+,57,female,2,own,moderate,little,192,51,car,good,1
+726.0,47,male,1,own,quite rich,,1316,15,radio/TV,good,0
+,69,female,2,own,moderate,,1668,19,radio/TV,bad,1
+59.0,23,female,1,rent,little,little,6229,36,furniture/equipment,bad,0
+137.0,66,male,1,own,quite rich,moderate,766,12,radio/TV,bad,0
+173.0,33,male,2,own,little,moderate,1414,8,radio/TV,good,0
+48.0,39,male,1,own,little,,7228,11,car,good,0
+,48,female,2,free,little,little,3617,14,car,good,1
+928.0,58,male,2,own,,,1867,30,radio/TV,good,0
+,51,female,2,own,rich,,4528,28,car,bad,1
+877.0,28,male,2,own,little,,3595,36,radio/TV,good,0
+463.0,38,male,2,own,,moderate,754,12,education,good,0
+,30,female,2,free,little,moderate,1011,44,furniture/equipment,good,1
+901.0,44,male,2,own,,,3485,20,car,good,0
+734.0,37,female,2,own,little,,3380,4,car,good,0
+15.0,32,female,1,own,moderate,little,1282,24,radio/TV,bad,0
+533.0,26,male,2,own,moderate,,1311,24,radio/TV,good,0
+439.0,26,female,0,own,little,rich,609,12,business,bad,0
+383.0,26,male,2,own,little,rich,1330,12,car,good,0
+280.0,23,male,2,rent,rich,,3368,15,car,good,0
+,36,female,1,own,little,,8396,41,furniture/equipment,good,1
+146.0,39,female,2,own,little,little,860,6,car,good,0
+895.0,31,male,3,own,,,8947,36,car,good,0
+465.0,63,male,2,own,little,little,2924,24,car,good,0
+,48,female,2,free,little,,2020,15,car,bad,1
+184.0,36,male,2,own,little,moderate,884,18,car,bad,0
+222.0,30,male,2,own,little,,707,12,radio/TV,good,0
+407.0,27,male,2,own,little,little,1053,15,radio/TV,good,0
+,39,female,2,rent,little,moderate,2346,20,radio/TV,bad,1
+63.0,25,male,2,own,little,moderate,14421,48,business,bad,0
+,47,female,2,own,little,,497,11,radio/TV,good,1
+276.0,26,female,2,own,little,,2404,18,radio/TV,good,0
+887.0,23,male,2,own,little,moderate,15672,48,business,bad,0
+697.0,38,female,0,own,little,,926,12,car,good,0
+,55,female,2,free,little,rich,1862,23,education,good,1
+95.0,58,male,2,rent,little,moderate,15945,54,business,bad,0
+,26,female,2,rent,little,moderate,7350,22,domestic appliances,good,1
+610.0,22,female,2,own,moderate,little,741,12,domestic appliances,bad,0
+,25,female,2,own,rich,,4080,63,radio/TV,good,1
+973.0,36,male,2,rent,little,little,7297,60,business,bad,0
+,41,female,2,rent,quite rich,,3950,5,radio/TV,good,1
+539.0,45,female,1,own,little,rich,3049,18,furniture/equipment,good,0
+604.0,23,female,2,own,little,rich,1275,10,furniture/equipment,good,0
+,35,female,1,own,little,moderate,1495,40,car,good,1
+333.0,24,female,1,rent,moderate,,11590,48,car,bad,0
+110.0,31,male,2,own,moderate,moderate,1449,6,business,good,0
+,51,female,2,own,quite rich,rich,2214,13,radio/TV,bad,1
